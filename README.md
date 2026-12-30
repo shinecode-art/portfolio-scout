@@ -40,6 +40,14 @@ Data lives in `data/portfolios.db` (SQLite) and screenshots in `data/shots/`. Bo
 
 To label sites as personal, company, university and so on, run `node scripts/classify-sites.mjs --apply`.
 
+## Tests
+
+```bash
+npm test
+```
+
+The tests cover reading a country or US state from free text, the gallery's filters, and reading a page's colors, fonts and tools. They use a small website on your own computer, so they need no internet and no token. They need Node.js 22.18 or newer. Crawling, the database and the screens have no automated tests yet.
+
 ## Deploying
 
 The app is built to run on one machine. Before deploying to a serverless host such as Vercel:
@@ -55,4 +63,4 @@ The app is built to run on one machine. Before deploying to a serverless host su
 
 ## About this project
 
-I built this in October and November 2026 with the help of AI coding assistants, and published it here in December 2026 after cleaning it up and updating its packages. There are no automated tests yet.
+I built this in October and November 2026 with the help of AI coding assistants, and published it here in December 2026 after cleaning it up and updating its packages.
